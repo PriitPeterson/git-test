@@ -1,0 +1,212 @@
+[
+ {
+  "id": "0",
+  "domain_name": "beebitarbed.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "1",
+  "domain_name": "xshop.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "2",
+  "domain_name": "hooldusteenus.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "3",
+  "domain_name": "teleskoobipood.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "4",
+  "domain_name": "globallogistics.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "5",
+  "domain_name": "ledlights.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "6",
+  "domain_name": "lihakuningas.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "7",
+  "domain_name": "aiasaadused.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "8",
+  "domain_name": "metastuudio.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "9",
+  "domain_name": "furny.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "10",
+  "domain_name": "ponid.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "11",
+  "domain_name": "trendpoint.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "12",
+  "domain_name": "teemehead.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "13",
+  "domain_name": "renovir.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "14",
+  "domain_name": "jouluraamat.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "15",
+  "domain_name": "raadio3.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "16",
+  "domain_name": "championgeneraatorid.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "17",
+  "domain_name": "myerasmus.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "18",
+  "domain_name": "k57.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "19",
+  "domain_name": "n26.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "20",
+  "domain_name": "vinylcasino.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "21",
+  "domain_name": "slotexo.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "22",
+  "domain_name": "0002.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "23",
+  "domain_name": "xn--julukink-e4a.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "24",
+  "domain_name": "ipark.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "25",
+  "domain_name": "kaz.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "26",
+  "domain_name": "gdb.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "27",
+  "domain_name": "mari-kask.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "28",
+  "domain_name": "qwrtx.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ },
+ {
+  "id": "29",
+  "domain_name": "elupaik.ee",
+  "starts_at": "2026-12-11T00:00:00+02:00",
+  "ends_at": "2026-12-11T23:59:59+02:00",
+  "auction_type": "blind"
+ }
+]
